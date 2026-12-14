@@ -63,6 +63,96 @@
     --sheen: #ffffff1e;
     --switch: #776c84;
   }
+  [data-palette='ocean'] {
+    --page: #f2f7fb;
+    --header: #f8fbfd;
+    --ink: #182b3b;
+    --muted: #4c6376;
+    --line: #dce7ef;
+    --hover-line: #9fc9e1;
+    --accent: #096b9e;
+    --accent-hover: #085782;
+    --accent-ink: #0c5d8b;
+    --soft: #deeffa;
+    --subtle: #e9f2f8;
+    --glass: #f7fcffe3;
+  }
+  [data-palette='ocean'][data-theme='dark'] {
+    --page: #101a24;
+    --header: #14212d;
+    --surface: #1a2937;
+    --ink: #eef7ff;
+    --muted: #b9cddd;
+    --line: #314658;
+    --hover-line: #4f819b;
+    --accent: #0c6f9f;
+    --accent-hover: #095c86;
+    --accent-ink: #a4dbfa;
+    --soft: #203e52;
+    --subtle: #263a4c;
+    --glass: #182a39e8;
+    --glass-line: #456176;
+  }
+  [data-palette='sage'] {
+    --page: #f2f7f3;
+    --header: #f8fbf8;
+    --ink: #192d26;
+    --muted: #4e665c;
+    --line: #dce9e1;
+    --hover-line: #a5c9b5;
+    --accent: #236c54;
+    --accent-hover: #1a5944;
+    --accent-ink: #23634e;
+    --soft: #deefe4;
+    --subtle: #e9f2eb;
+    --glass: #f8fcf9e3;
+  }
+  [data-palette='sage'][data-theme='dark'] {
+    --page: #111c18;
+    --header: #16231d;
+    --surface: #1c2b24;
+    --ink: #edf8f0;
+    --muted: #bed0c6;
+    --line: #344a3e;
+    --hover-line: #55846d;
+    --accent: #286f55;
+    --accent-hover: #205b46;
+    --accent-ink: #a9e7c5;
+    --soft: #263f33;
+    --subtle: #2c4035;
+    --glass: #1b2c24e8;
+    --glass-line: #476656;
+  }
+  [data-palette='ember'] {
+    --page: #fbf5f1;
+    --header: #fdf9f6;
+    --ink: #36241f;
+    --muted: #6d554b;
+    --line: #eee1d9;
+    --hover-line: #dfb2a1;
+    --accent: #a04731;
+    --accent-hover: #873a28;
+    --accent-ink: #933e2b;
+    --soft: #fae7dd;
+    --subtle: #f6ede6;
+    --glass: #fff9f5e3;
+  }
+  [data-palette='ember'][data-theme='dark'] {
+    --page: #211613;
+    --header: #291c18;
+    --surface: #35241f;
+    --ink: #fff1e9;
+    --muted: #e0c4b8;
+    --line: #523b32;
+    --hover-line: #936451;
+    --accent: #a34b35;
+    --accent-hover: #8d402e;
+    --accent-ink: #ffc3aa;
+    --soft: #503024;
+    --subtle: #483129;
+    --glass: #31231ee8;
+    --glass-line: #705044;
+  }
   html {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
