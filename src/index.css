@@ -1,10 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 @import 'tailwindcss';
 
+@theme {
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+@keyframes popup {
+  from { opacity: 0; transform: translateY(8px) scale(.94); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes veil {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes view-in {
+  from { opacity: .55; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes icon-pop {
+  0% { transform: scale(.77, 1.19) translateY(2px); }
+  48% { transform: scale(1.13, .95) translateY(-2px); }
+  75% { transform: scale(.96, 1.05); }
+  100% { transform: scale(1); }
+}
+
 @layer base {
+  [data-theme] {
+    color-scheme: light;
+    --page: #f7f6fb;
+    --header: #faf9fd;
+    --surface: #fff;
+    --ink: #201b2c;
+    --muted: #615b6f;
+    --line: #e8e4ef;
+    --hover-line: #cdbbea;
+    --accent: #6941d4;
+    --accent-hover: #5933bd;
+    --accent-ink: #6137c4;
+    --soft: #eee7fc;
+    --subtle: #f1edf7;
+    --glass: #fcfaffd9;
+    --glass-line: #fffffff2;
+    --sheen: #fff;
+    --switch: #777081;
+  }
+  [data-theme='dark'] {
+    color-scheme: dark;
+    --page: #14121b;
+    --header: #191622;
+    --surface: #201c2a;
+    --ink: #f4effa;
+    --muted: #c3bbd0;
+    --line: #383141;
+    --hover-line: #785eaa;
+    --accent: #7549db;
+    --accent-hover: #6b3cd6;
+    --accent-ink: #d2bcff;
+    --soft: #372751;
+    --subtle: #2d243c;
+    --glass: #231d30e8;
+    --glass-line: #594967;
+    --sheen: #ffffff1e;
+    --switch: #776c84;
+  }
   html {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    font-family: var(--font-sans);
   }
+
+  button:not(:disabled) { cursor: pointer; }
 
   :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
     outline: 2px solid currentColor;
