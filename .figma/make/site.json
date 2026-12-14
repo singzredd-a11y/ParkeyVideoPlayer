@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Play and organize local video files offline with essential playback controls, customizable settings, and light or dark themes in a sleek, easy-to-use interface.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
